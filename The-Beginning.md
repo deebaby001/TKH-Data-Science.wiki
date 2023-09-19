@@ -4,7 +4,8 @@ Overview: It's September 2023, the other day my fellow cohort members and I rece
 I plan to provide as much up-to-date info on my status in the wiki. However, I think following my git projects will be even more insightful! 
 That's just my thoughts! 
 
-Moving Forward--- So, over the next couple of weeks I will be doing a lot of pre-work and building of the structure for my involvement in the program.
+Moving Forward--- So, over the next couple of weeks I will be doing a lot of pre-work and building initial structure for my TKH program.
+
 Stay Tuned!
 
 
