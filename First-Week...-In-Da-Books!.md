@@ -7,11 +7,13 @@ OK... WEEK 1 Down in the Books...YES!
 
 
 
-I'm Proud of Myself... I AM Progressing, I AM Evolving and  IAM Making a difference!
+I'm Proud of Myself... I AM Progressing, I AM Evolving and  I AM Making a difference!
 
-I learned so very much this week! I think the biggest lesson is PACITENCE!
+I learned so very much this week! I think the biggest lesson is PATIENCE! Knowing that things will get better, in time.
 
-Loved meeting the TKH leadership team, Instructors and Support Personnel!
+Enjoyed orientation and  meeting the TKH leadership Team, Instructors and Support Personnel!
 
-I have lots to do so let me get to it!
+Attended a Industry Meeting on: _Snowflake_
+
+I have lots to do so...let me get to it!
 Peace!
