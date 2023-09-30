@@ -1,6 +1,6 @@
 OK... WEEK 1 Down in the Books...YES!
 
-
+Entry Date: 09-30-2023
 
 ![image](https://github.com/deebaby001/TKH-Data-Science/assets/14750340/e3397c23-8714-44a7-a401-d0f174174dcb)
 
