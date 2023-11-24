@@ -1,9 +1,10 @@
 # _A Little About Me:_
 
-1. Respect Myself and Others
-1. A Researcher and Seeker of Information
-1. Believer in All Possibilities...Never Give Up!
-1. Primary Objective: Utilize ML to improve the lives of the people throughout our local and global communities.
+1. Dee is my nickname
+2. Respect Myself and Others
+3. A Researcher and Seeker of Information
+4. Believer in All Possibilities...Never Give Up!
+5. Primary Objective: Utilize ML to improve the lives of the people throughout our local and global communities.
 
 # ****My New Endeavor****... ****Data Science!****
 
